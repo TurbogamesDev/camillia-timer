@@ -13,6 +13,7 @@ def on_press(key: keyboard.Key | keyboard.KeyCode | None):
         timer.toggle_playstate()
 
 def main():
+    timer.pre_pause_seconds = 60 * float(input("Enter minutes studied already: "))
     # window.title("Timer")
     # window.geometry("150x50")
     # window.overrideredirect(True)
@@ -25,4 +26,4 @@ def main():
     while True:
         print(timer.get_timer_text())
 
-        time.sleep(0.2)
+        time.sleep(1)
